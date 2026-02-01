@@ -1,0 +1,8 @@
+Project: Login and Signup Pages
+Developer: Rumaisa Aman
+Assigned by: Usama Aslam
+Organization: U Devs
+Date: 1 February 2026
+GitHub Repository: https://github.com/rumaisaaman2004/login-signup
+Live Demo: https://rumaisaaman2004.github.io/login-signup/
+Notes: Project developed without using any AI tools
